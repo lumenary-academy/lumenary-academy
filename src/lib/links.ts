@@ -24,6 +24,12 @@ export const PREP_URL = "https://prep.lumenary.academy";
  */
 export const TUTORING_URL = "https://www.gideontasks.com/tutoring";
 
+/**
+ * Tutoring with Ian Joiner on Lumenary Prep: one tutor's paid lessons, in English. The site links it
+ * once, from the same section, beside Gideon Tasks.
+ */
+export const PREP_TUTORING_URL = `${PREP_URL}/tutoring`;
+
 export const SOURCE_URL = "https://github.com/lumenary-academy/lumenary-academy";
 export const CODE_LICENCE_URL = `${SOURCE_URL}/blob/main/LICENSE`;
 export const CONTENT_LICENCE_URL = `${SOURCE_URL}/blob/main/LICENSE-CONTENT`;

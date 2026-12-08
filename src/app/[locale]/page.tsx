@@ -5,7 +5,7 @@ import type { LucideIcon } from "lucide-react";
 import { DIVISIONS } from "@lumenary/core/brand";
 import { resolveLocale } from "@lumenary/core/i18n/server";
 import { href, i18n } from "@/lib/site";
-import { PREP_URL, TUTORING_URL, linguaHome, scientiaHome } from "@/lib/links";
+import { PREP_TUTORING_URL, PREP_URL, TUTORING_URL, linguaHome, scientiaHome } from "@/lib/links";
 import { LINGUA_SAMPLES, PREP_SAMPLES, linguaLesson, prepLesson } from "@/lib/samples";
 import { SCIENTIA_PENDING, SCIENTIA_SUBJECTS, sampleLesson, scientiaHref } from "@/lib/subjects";
 import { SUBJECT_LOOK } from "@/components/subject-look";
@@ -210,7 +210,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         </div>
       </section>
 
-      {/* The one pointer to tutors and classes: a separate marketplace, disclosed, on this page only. */}
+      {/* The one pointer to tutors and classes: a separate marketplace, disclosed, and Ian's own tutoring on Lumenary Prep; on this page only. */}
       <section id="tutors" className="scroll-mt-20 border-t border-line" aria-labelledby="tutors-title">
         <div className="container-page py-12 sm:py-14">
           <h2 id="tutors-title" className="text-2xl font-semibold text-ink">
@@ -218,9 +218,12 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           </h2>
           <p className="mt-3 max-w-3xl leading-relaxed text-ink-2">{t("academy.tutors.text")}</p>
           <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted">{t("academy.tutors.owner")}</p>
-          <p className="mt-4">
+          <p className="mt-4 flex flex-wrap gap-x-6 gap-y-3">
             <a href={TUTORING_URL} className="link inline-flex items-center gap-1 font-semibold">
               {t("academy.tutors.link")} {external}
+            </a>
+            <a href={PREP_TUTORING_URL} hrefLang="en" className="link inline-flex items-center gap-1 font-semibold">
+              {t("academy.tutors.ian")} {external}
             </a>
           </p>
         </div>

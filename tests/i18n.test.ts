@@ -58,9 +58,10 @@ describe("the site's message catalogues", () => {
         for (const k of ["text", "owner", "link"]) expect(flat.get(`academy.tutors.${k}`), k).toContain("Gideon Tasks");
         expect(flat.get("academy.tutors.owner")).toContain("Gideon Solutions, LLC");
         expect(flat.get("academy.tutors.owner")).toContain("Lumenary Academy");
+        expect(flat.get("academy.tutors.ian")).toContain("Ian");
       });
       it("names no price in the tutors and classes section", () => {
-        for (const k of ["title", "text", "owner", "link"]) expect(flat.get(`academy.tutors.${k}`), k).not.toMatch(/[$€£₹¥]|\d/);
+        for (const k of ["title", "text", "owner", "link", "ian"]) expect(flat.get(`academy.tutors.${k}`), k).not.toMatch(/[$€£₹¥]|\d/);
       });
     });
   }

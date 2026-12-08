@@ -23,8 +23,8 @@ const LOCALE = "(en|es|ar|hi|sw|zh-Hans)";
 /**
  * Whether a link to one of the three divisions' sites is well formed, and points where that site has
  * a page: Scientia and Lingua pages at /<locale>/…/ with a trailing slash (Scientia's courses only in
- * English, a Math lesson only in English and its translations); Prep's front page, or a Prep lesson
- * without a trailing slash. Returns the problem, or null for a good link.
+ * English, a Math lesson only in English and its translations); Prep's front page, a Prep lesson
+ * without a trailing slash, or Prep's tutoring page. Returns the problem, or null for a good link.
  */
 export function divisionLinkProblem(url: string): string | null {
   if (url.startsWith("https://scientia.lumenary.academy")) {
@@ -44,7 +44,7 @@ export function divisionLinkProblem(url: string): string | null {
     return new RegExp(`^https://lingua\\.lumenary\\.academy/${LOCALE}/(?:[a-z0-9-]+/)*$`).test(url) ? null : "not https://lingua.lumenary.academy/<locale>/…/";
   }
   if (url.startsWith("https://prep.lumenary.academy")) {
-    return /^https:\/\/prep\.lumenary\.academy(?:\/courses\/[a-z0-9-]+\/lessons\/[a-z0-9-]+)?$/.test(url) ? null : "not https://prep.lumenary.academy[/courses/<course>/lessons/<slug>]";
+    return /^https:\/\/prep\.lumenary\.academy(?:\/courses\/[a-z0-9-]+\/lessons\/[a-z0-9-]+|\/tutoring)?$/.test(url) ? null : "not https://prep.lumenary.academy[/courses/<course>/lessons/<slug> | /tutoring]";
   }
   return "not a division's site";
 }

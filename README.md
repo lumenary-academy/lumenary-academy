@@ -70,7 +70,7 @@ Scientia's course pages (Chemistry, CS and the rest) exist only in English, so t
 
 ### Tutors and classes
 
-The front page ends with one plain section, "Tutors & classes" (`academy.tutors.*`). It says that Lumenary Scientia's and Lumenary Lingua's lessons are free and complete on their own, and that anyone who wants a person to teach them can find independent tutors and organisations' lessons and classes on Gideon Tasks, a separate marketplace. It says that Gideon Tasks is run by Gideon Solutions, LLC, under the same ownership as Lumenary Academy, and links its tutoring page (`TUTORING_URL` in `src/lib/links.ts`) once. It names no prices and appears nowhere else on the site.
+The front page ends with one plain section, "Tutors & classes" (`academy.tutors.*`). It says that Lumenary Scientia's and Lumenary Lingua's lessons are free and complete on their own, and that anyone who wants a person to teach them can find independent tutors and organisations' lessons and classes on Gideon Tasks, a separate marketplace. It says that Gideon Tasks is run by Gideon Solutions, LLC, under the same ownership as Lumenary Academy, and links its tutoring page (`TUTORING_URL` in `src/lib/links.ts`) once. Beside it is one plain link, "Tutoring with Ian" (`academy.tutors.ian`), to Ian Joiner's own tutoring on Lumenary Prep (`PREP_TUTORING_URL`, https://prep.lumenary.academy/tutoring, in English), where the price and the rules are. The section names no prices and appears nowhere else on the site.
 
 ## How it uses @lumenary/core
 
@@ -99,7 +99,7 @@ Every non-English interface string is an unreviewed machine draft. Most were cop
 
 - `academy.visitScientia` ("Visit Lumenary Scientia"): written for this site from the existing translation of "Visit Lumenary Prep" (`divisions.prepCta`), with the division's name changed.
 - `academy.notFound.title`, `academy.notFound.text` (the not-found message): copied from Lumenary Lingua's `lingua.notFound.*`, which are also awaiting review there.
-- `academy.tutors.*` (the front page's "Tutors & classes" section): machine drafts written for this section, the same wording as Lumenary Scientia's and Lumenary Lingua's except the first sentence. "Gideon Tasks", "Gideon Solutions, LLC" and "Lumenary Academy" stay untranslated.
+- `academy.tutors.*` (the front page's "Tutors & classes" section): machine drafts written for this section, the same wording as Lumenary Scientia's and Lumenary Lingua's except the first sentence. "Gideon Tasks", "Gideon Solutions, LLC" and "Lumenary Academy" stay untranslated. `academy.tutors.ian` ("Tutoring with Ian") is a machine draft too; "Ian" stays as written.
 
 The 404 page and the language-picking root page are in English, because they cannot know the reader's language. They link to every locale's front page by its own name. The prose pages in `content/pages` are in English only.
 
